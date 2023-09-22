@@ -54,7 +54,7 @@ export const ChapterTitleForm = ({
   const onSubmit = async (values: z.infer<typeof formSchema>) => {
     try {
       await axios.patch(`/api/courses/${courseId}/chapters/${chapterId}`, values);
-      toast.success("Course title updated");
+      toast.success("Chapter title updated");
       toggleEdit();
       router.refresh();
     } catch (error : any) {
